@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ostro</title>
+
+  <!-- Google Fonts: Inter (шрифт из макета; проверьте название в Figma) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- СНАЧАЛА reset, ПОТОМ ваши стили -->
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Первый блок макета (hero) -->
+  <section class="hero">
+    <div class="hero__content">
+      <h1 class="hero__title">Guiding consumers and clinicians to the best treatment, faster</h1>
+      
+      <!-- Родитель с relative -->
+      <div class="hero-bottom">
+        <p>Ostro creates informative connections between those who make medicines and those who take them.</p>
+        <a href="#" class="btn">See products</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!--Aboutt-->
+  <section class="about">
+  <div class="about-content">
+    <div class="about-text">
+      <h2>ABOUT</h2>
+      <p>Today, consumers and healthcare providers (HCPs) are bombarded with information about new healthcare treatment options. 
+        And for life sciences brands, it can be hard to cut through the noise</p>
+      <p>But with Ostro, it's easy to amplify your brand message...</p>
+    </div>
+    
+    <div class="about-image">
+      <img src="phone.jpg" alt="Phone">
+    </div>
+  </div>
+</section>
+
+<section class="products">
+  <h2>Products</h2>
+  
+  <div class="products-grid">
+    <!-- Карточка 1 -->
+    <article class="product-card">
+      <div class="product-image">
+        <img src="..." alt="">
+      </div>
+      <div class="product-info">
+        <h3>Tailor</h3>
+        <p>Tailor uses AI to frictionlessly provide PRC-approved content right to HCPs’ fingertips.</p>
+        <a href="#" class="btnlearn">Learn more</a>
+      </div>
+    </article>
+    <!-- Card 2-->
+    <article class="product-card">
+      <div class="product-image">
+        <img src="navigate.png" alt="">
+      </div>
+      <div class="product-info">
+        <h3>Navigate</h3>
+        <p>Ostro Navigate boosts consumer engagement with an easy-to-implement, personalized 1:1 healthcare experience.</p>
+        <a href="#" class="btnlearn">Learn more</a>
+      </div>
+    </article>
+    <!-- Card 3-->
+    <article class="product-card">
+      <div class="product-image">
+        <img src="attribute.png" alt="">
+      </div>
+      <div class="product-info">
+        <h3>Attribute</h3>
+        <p>Ostro Attribute connects brand marketing campaigns and consumer online activity to clinical outcomes, allowing you to increase the impact of your commercial spend and consumer experience.</p>
+        <a href="#" class="btnlearn">Learn more</a>
+      </div>
+    </article>
+    <!-- Card 4-->
+     <article class="product-card">
+      <div class="product-image">
+        <img src="measure.png" alt="">
+      </div>
+      <div class="product-info">
+        <h3>Measure</h3>
+        <p>Ostro Measure delivers real-time analytics and performance insights across all your marketing channels, enabling you to optimize spend, track KPIs, and prove ROI on every campaign.</p>
+        <a href="#" class="btnlearn">Learn more</a>
+      </div>
+    </article>
+    <!-- Card 5-->
+     <article class="product-card">
+      <div class="product-image">
+        <img src="engage.png" alt="">
+      </div>
+      <div class="product-info">
+        <h3>Engage</h3>
+        <p>Ostro Engage powers multichannel patient communication programs — from SMS and email to in-app messaging — helping brands build meaningful, compliant relationships with patients at every stage of their journey.</p>
+        <a href="#" class="btnlearn">Learn more</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+  <script src="index.js"></script>
+</body>
+</html>

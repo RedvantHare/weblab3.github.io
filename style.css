@@ -1,0 +1,178 @@
+/* Шрифт для всей страницы (запасной - системный) */
+body {
+  font-family: 'Inter', sans-serif;
+  color: #000;
+}
+
+.hero {
+  position: relative;          /* создаём контекст позиционирования */
+  display: flex;
+  background: #e8f4fc;
+  min-height: 500px;
+  overflow: hidden;
+
+  /* Фон: положите экспортированную из Figma картинку рядом, например hero.jpg.
+     Если файла нет, будет виден голубой градиент. */
+  background-image: url('hero.jpg'), linear-gradient(120deg, #a8dcec 0%, #bfe6f1 55%, #d9eff7 100%);
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+
+  padding: 28px 44px;
+}
+
+.hero__content {
+  max-width: 560px;
+}
+
+.hero-bottom {
+  position: absolute;          /* вырываем из потока */
+  bottom: 40px;
+  left: 40px;
+  max-width: 380px;
+}
+
+.hero__title {
+  max-width: 540px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
+
+.hero__text {
+  font-size: 15px;
+  max-width: 420px;
+  margin-bottom: 28px;
+}
+
+.about-content {
+  display: flex;
+  gap: 60px;                   /* расстояние между текстом и картинкой */
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 40px;
+}
+
+.about-text {
+  flex: 1;                     /* занимает 50% */
+}
+
+.about-image {
+  flex: 1;                     /* занимает 50% */
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.products {
+  background: #000;
+  color: #fff;
+  padding: 80px 40px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* 2 колонки */
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Внутри каждой карточки — Flex */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Tailor — первая ячейка */
+.product-card:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+/* Navigate — сдвигаем вниз */
+.product-card:nth-child(2) {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+/* Attribute — справа от Tailor */
+.product-card:nth-child(3) {
+  grid-column: 2;
+  grid-row: 2;   /* занимает две строки */
+}
+
+.product-card:nth-child(4) {
+  grid-column: 1;
+  grid-row: 3;   /* занимает две строки */
+}
+
+.product-card:nth-child(5) {
+  grid-column: 2;
+  grid-row: 3;   /* занимает две строки */
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1;                /* чтобы кнопки были на одном уровне */
+}
+
+.product-info .btn {
+  margin-top: auto;            /* кнопка прижимается вниз */
+}
+
+/* ===== Кнопка / ссылка "See products" ===== */
+.btn {
+  display: inline-block;
+  padding: 6px 17px;
+  font-size: 13px;
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 999px;          /* "таблетка" */
+  transition: all 0.3s ease;
+}
+
+/* Состояния: наведение, фокус с клавиатуры и нажатие (смена цвета) */
+.btn:hover,
+.btn:focus {
+  color: #fff;
+  background-color: #000;
+}
+
+.btn:active {
+  background-color: #333;
+  border-color: #333;
+}
+
+/* ===== Кнопка / ссылка "Learn more" ===== */
+.btnlearn {
+  display: inline-block;
+  padding: 6px 17px;
+  font-size: 13px;
+  color: #ffffff;
+  background-color: #000000;
+  border: 1px solid #ffffff;
+  border-radius: 999px;          /* "таблетка" */
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+/* Состояния: наведение, фокус с клавиатуры и нажатие (смена цвета) */
+.btnlearn:hover,
+.btnlearn:focus {
+  color: #000000;
+  background-color: #ffffff;
+}
+
+.btnlearn:active {
+  background-color: #333;
+  border-color: #333;
+}
